@@ -10,20 +10,6 @@ A machine learning-based platform that analyzes the relationship between solar a
 - Pearson and Spearman correlation analysis
 - Lag-based cross-correlation analysis
 - Geomagnetic Risk Score prediction using XGBoost
-- Interactive Streamlit dashboard
-- Risk visualization and impact assessment
-
-## Tech Stack
-
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- XGBoost
-- SHAP
-- Streamlit
-- Matplotlib
-
 
 ## Data Sources
 
@@ -31,7 +17,6 @@ A machine learning-based platform that analyzes the relationship between solar a
 - GFZ Potsdam Kp & Ap Indices
 - WDC Kyoto Dst Index
   
-
 ## Sample Output
 
 <img width="1598" height="689" alt="image" src="https://github.com/user-attachments/assets/77f72492-f5bc-40ce-b80b-23b100a56211" />
